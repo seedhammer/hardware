@@ -7224,7 +7224,7 @@
 		)
 		(uuid "20374194-59e7-40aa-b28c-b98576151164")
 	)
-	(text "I_{LIM}=0-6.7A"
+	(text "I_{LIM}=0-6.7A\nV_{UVLO}=16V"
 		(exclude_from_sim no)
 		(at 256.54 94.742 0)
 		(effects
@@ -7368,6 +7368,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "05d572cf-dbf2-49d7-bfa7-707cd30b3ce6")
+	)
+	(junction
+		(at 231.14 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08618b7d-4b61-416a-b0a2-a207ebe17056")
 	)
 	(junction
 		(at 248.92 49.53)
@@ -7598,6 +7604,12 @@
 		(uuid "a5ae6c49-8045-41a5-9344-6f71ce5f1b53")
 	)
 	(junction
+		(at 231.14 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7601a09-ec17-4230-b333-f491cb01484e")
+	)
+	(junction
 		(at 71.12 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7614,12 +7626,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9750d21-96e7-49e7-b1f7-f5b8f7ed97ee")
-	)
-	(junction
-		(at 233.68 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aa93e693-180c-4ebe-8f94-d4e6849b7016")
 	)
 	(junction
 		(at 135.89 43.18)
@@ -8089,6 +8095,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 57.15) (xy 231.14 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bfd1099-c44a-4979-980f-34e0a0b12c2d")
+	)
+	(wire
+		(pts
 			(xy 181.61 45.72) (xy 190.5 45.72)
 		)
 		(stroke
@@ -8419,7 +8435,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 49.53) (xy 248.92 49.53)
+			(xy 215.9 49.53) (xy 248.92 49.53)
 		)
 		(stroke
 			(width 0)
@@ -8486,6 +8502,16 @@
 			(type default)
 		)
 		(uuid "22b50e5c-6b71-45a2-85b2-60b366389d4f")
+	)
+	(wire
+		(pts
+			(xy 231.14 57.15) (xy 237.49 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "233961ca-3977-4354-8265-2ae0d60e85a9")
 	)
 	(wire
 		(pts
@@ -9339,16 +9365,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 49.53) (xy 233.68 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55f41107-b27d-4417-aa27-c8eea03d0307")
-	)
-	(wire
-		(pts
 			(xy 128.27 43.18) (xy 128.27 45.72)
 		)
 		(stroke
@@ -9566,6 +9582,16 @@
 			(type default)
 		)
 		(uuid "5f645bdc-e537-487a-b2f7-a161e489d664")
+	)
+	(wire
+		(pts
+			(xy 231.14 55.88) (xy 231.14 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fa933fe-7aa0-4c56-a440-b766c00702f1")
 	)
 	(wire
 		(pts
@@ -10059,16 +10085,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 49.53) (xy 233.68 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bd33cb8-48e3-4e01-8443-dcacd9f3b5aa")
-	)
-	(wire
-		(pts
 			(xy 20.32 176.53) (xy 34.29 176.53)
 		)
 		(stroke
@@ -10226,6 +10242,16 @@
 			(type default)
 		)
 		(uuid "86bbffd7-6dbb-41da-986a-a118887dbb1f")
+	)
+	(wire
+		(pts
+			(xy 231.14 49.53) (xy 231.14 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "871151cc-c9d4-4deb-b7bf-7a51e2050b55")
 	)
 	(wire
 		(pts
@@ -10589,6 +10615,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 71.12) (xy 237.49 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98c1cf86-e1aa-4028-9b70-8627edf44719")
+	)
+	(wire
+		(pts
 			(xy 450.85 176.53) (xy 458.47 176.53)
 		)
 		(stroke
@@ -10716,6 +10752,16 @@
 			(type default)
 		)
 		(uuid "9ee150e7-8b79-4331-a94e-97b389431de8")
+	)
+	(wire
+		(pts
+			(xy 237.49 71.12) (xy 237.49 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fef711e-be6c-4210-ad01-39a3d52c5648")
 	)
 	(wire
 		(pts
@@ -11706,16 +11752,6 @@
 			(type default)
 		)
 		(uuid "d10e288e-f5cf-4e8f-a6bf-c991d4010466")
-	)
-	(wire
-		(pts
-			(xy 233.68 71.12) (xy 238.76 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1c2cdcc-800e-4899-9342-01768a7833a8")
 	)
 	(wire
 		(pts
@@ -20462,6 +20498,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 231.14 60.96 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4fe0cef7-fed3-44b0-8439-904df4535b4a")
+		(property "Reference" "R41"
+			(at 228.6 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 228.6 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 231.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905"
+			(at 231.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 231.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 231.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "19db2441-8984-40e3-b363-c28c101e6a2a")
+		)
+		(pin "1"
+			(uuid "87932a93-2f27-45ac-bd18-9bd2ce14d2ae")
+		)
+		(instances
+			(project "muscle"
+				(path "/e4f777a6-82c9-4514-a2d3-4bfa04299680"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 299.72 224.79 0)
 		(unit 1)
@@ -23043,6 +23172,83 @@
 			(project "muscle"
 				(path "/e4f777a6-82c9-4514-a2d3-4bfa04299680"
 					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 231.14 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ff3cb3f-7f68-4a7b-bd66-a30909f2b3a3")
+		(property "Reference" "#PWR056"
+			(at 231.14 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 231.14 68.072 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 231.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ddde729-e2c1-45a2-a8d8-9fa9641bec4c")
+		)
+		(instances
+			(project "muscle"
+				(path "/e4f777a6-82c9-4514-a2d3-4bfa04299680"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -25942,6 +26148,99 @@
 			(project "muscle"
 				(path "/e4f777a6-82c9-4514-a2d3-4bfa04299680"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 231.14 53.34 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9000bb46-ef67-43e0-9897-28984576816a")
+		(property "Reference" "R37"
+			(at 228.6 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "68k"
+			(at 228.6 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 231.14 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/FOJAN-FRC0402F6802TS/C2909379"
+			(at 231.14 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 231.14 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2909379"
+			(at 231.14 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "44bd832b-5549-4c00-85a6-d6a543d461dc")
+		)
+		(pin "1"
+			(uuid "d7bd5968-d73c-4ff5-a5d6-66a16f17aee9")
+		)
+		(instances
+			(project "muscle"
+				(path "/e4f777a6-82c9-4514-a2d3-4bfa04299680"
+					(reference "R37")
 					(unit 1)
 				)
 			)
