@@ -14203,7 +14203,6 @@
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 250.19 200.66 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14213,7 +14212,7 @@
 		(dnp no)
 		(uuid "20581f40-1cd3-45e2-b621-8c1610841a53")
 		(property "Reference" "R17"
-			(at 247.65 199.3899 0)
+			(at 252.73 199.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14224,7 +14223,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 247.65 201.9299 0)
+			(at 252.73 201.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16234,7 +16233,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 67.31 227.33 180)
+		(at 67.31 227.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16245,25 +16244,23 @@
 		(fields_autoplaced yes)
 		(uuid "47ae49b7-d025-4f71-8f67-54613b18cc15")
 		(property "Reference" "R29"
-			(at 69.85 226.0599 0)
+			(at 67.31 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "5.1k"
-			(at 69.85 228.5999 0)
+			(at 67.31 224.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
@@ -18941,6 +18938,7 @@
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 313.69 234.95 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18950,7 +18948,7 @@
 		(dnp no)
 		(uuid "78be65a0-3db5-4df5-b777-8801b6db3b30")
 		(property "Reference" "R19"
-			(at 316.23 233.6799 0)
+			(at 311.15 233.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18961,7 +18959,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 316.23 236.2199 0)
+			(at 311.15 236.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19225,7 +19223,6 @@
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 250.19 209.55 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19235,7 +19232,7 @@
 		(dnp no)
 		(uuid "82280586-65de-4caa-b9fc-4b9458bfca8b")
 		(property "Reference" "C27"
-			(at 247.65 208.2799 0)
+			(at 252.73 208.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19246,7 +19243,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 247.65 210.8199 0)
+			(at 252.73 210.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20209,6 +20206,7 @@
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 327.66 222.25 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20218,7 +20216,7 @@
 		(dnp no)
 		(uuid "8aecf48a-cc4c-42f4-868f-17610a08feea")
 		(property "Reference" "R18"
-			(at 330.2 220.9799 0)
+			(at 325.12 220.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20229,7 +20227,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 330.2 223.5199 0)
+			(at 325.12 223.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21434,6 +21432,7 @@
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 313.69 242.57 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21443,7 +21442,7 @@
 		(dnp no)
 		(uuid "963160b2-4c45-48e6-8fee-35bbf783f986")
 		(property "Reference" "C29"
-			(at 316.23 241.2999 0)
+			(at 311.15 241.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21454,7 +21453,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 316.23 243.8399 0)
+			(at 311.15 243.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26784,7 +26783,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 87.63 227.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26806,7 +26805,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26508-0402WGF2002TCE/C25765"
 			(at 90.17 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -26828,7 +26827,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25765"
 			(at 90.17 226.06 0)
 			(hide yes)
 			(show_name no)
