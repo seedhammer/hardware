@@ -16234,7 +16234,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 67.31 227.33 90)
+		(at 67.31 227.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16245,23 +16245,25 @@
 		(fields_autoplaced yes)
 		(uuid "47ae49b7-d025-4f71-8f67-54613b18cc15")
 		(property "Reference" "R29"
-			(at 67.31 222.25 90)
+			(at 69.85 226.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "5.1k"
-			(at 67.31 224.79 90)
+			(at 69.85 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
@@ -24648,7 +24650,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "5.1k"
 			(at 181.61 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24670,7 +24672,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905"
 			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -24692,7 +24694,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25905"
 			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -25398,7 +25400,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "5.1k"
 			(at 193.04 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25420,7 +25422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905"
 			(at 190.5 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -25442,7 +25444,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25905"
 			(at 190.5 137.16 0)
 			(hide yes)
 			(show_name no)
