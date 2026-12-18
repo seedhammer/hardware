@@ -3633,12 +3633,12 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at 2.009999 0 90)
+			(at 1.909999 0 90)
 			(layer "F.SilkS")
 			(uuid "4eb381fa-2a82-40b0-aa50-13737b904d1e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4061,7 +4061,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -5554,12 +5554,12 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C46"
-			(at 0 -1.16 90)
+			(at -2 0.04 90)
 			(layer "F.SilkS")
 			(uuid "5b653018-a4b1-490a-8c10-1d31f379c98c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -6302,7 +6302,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -8343,7 +8343,7 @@
 		(descr "WQFN, 16 Pin (Texas RTE0016C, https://www.ti.com/lit/ml/qfnd525b/qfnd525b.pdf, https://www.ti.com/lit/ds/symlink/tlv9064.pdf#page=49)")
 		(tags "WQFN NoLead Texas_RTE0016C")
 		(property "Reference" "U1"
-			(at 2.850001 0.43 180)
+			(at 2.850001 0.73 180)
 			(layer "F.SilkS")
 			(uuid "1f8bdb02-ff96-4f29-96dd-58bc01582471")
 			(effects
@@ -8964,12 +8964,12 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 1.98 0 270)
+			(at 1.88 0 270)
 			(layer "F.SilkS")
 			(uuid "451e1f8d-d7c5-4336-87a0-43a39cf6c226")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11985,7 +11985,7 @@
 			(uuid "ec6b7106-5371-47e8-9f17-c40d08913031")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -13830,7 +13830,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -14368,7 +14368,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -15049,12 +15049,12 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R34"
-			(at -2.409999 0 0)
+			(at -2.109999 0 0)
 			(layer "F.SilkS")
-			(uuid "d90a82d0-8087-4d85-baac-075d3a6fdced")
+			(uuid "b2e4c6ce-3868-49fe-8201-8fcd42b4c9cd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -15062,7 +15062,7 @@
 		(property "Value" "100"
 			(at 0 1.17 0)
 			(layer "F.Fab")
-			(uuid "739d6e14-31f2-4d7f-927c-8b005e5a5ed6")
+			(uuid "72198eb6-cd3b-4b4d-b2bd-d9c61b7c4e22")
 			(effects
 				(font
 					(size 1 1)
@@ -15074,7 +15074,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4bba549d-426b-4be8-9b05-5134a735de3e")
+			(uuid "a6fb7701-e22c-49b9-96fc-51e8f6c537a4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15085,7 +15085,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "246616e0-f6e8-4516-8976-c67ce0476cae")
+			(uuid "de194667-f881-4db0-a3e1-fe720ed579c2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16898,7 +16898,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R7"
-			(at -2.0125 -0.000001 90)
+			(at -1.9125 -0.000001 90)
 			(layer "F.SilkS")
 			(uuid "c2303ed9-7add-4d00-bb27-9e2cd6e4bf18")
 			(effects
@@ -22853,12 +22853,12 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 2 0 90)
+			(at 1.9 0 90)
 			(layer "F.SilkS")
 			(uuid "c5ffb659-b0ed-4404-915d-199e9a880ff3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -26929,12 +26929,12 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C43"
-			(at 2.43 0.020001 90)
+			(at 2.23 0.020001 90)
 			(layer "F.SilkS")
 			(uuid "29349c8f-73f8-4daf-a59a-5d9a89f17272")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -27795,7 +27795,7 @@
 			(uuid "05d3504c-ebc8-4ab8-bf10-8b82cd0f34f4")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -36202,6 +36202,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.7 0.7)
@@ -50176,7 +50177,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
