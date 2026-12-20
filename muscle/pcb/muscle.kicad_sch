@@ -149,173 +149,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_Receptacle_2P"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -7.112 8.636 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_Receptacle_2P"
-				(at 0.254 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -4.572 -0.254 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "2 Pins non-protected generic plug"
-				(at 0.254 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "2P mains receptacle wall"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CEE*7/2* CEE*7/16* CEE*7/17* NEMA*1?15* SN?441011*Type?11*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_Receptacle_2P_0_1"
-				(circle
-					(center 0 0)
-					(radius 5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Conn_Receptacle_2P_1_1"
-				(rectangle
-					(start -7.62 7.62)
-					(end 7.62 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center -3.175 0)
-					(radius 0.635)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 3.175 0)
-					(radius 0.635)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin power_in line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "L"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 -5.08 180)
-					(length 2.54)
-					(name "N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -3289,6 +3122,201 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mainboard:9CL4148BEFA"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "DC"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "9CL4148BEFA"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "easyeda2kicad:CONN-TH_9CL4148BEFA"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C48580349.pdf"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "SAMZO"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "9CL4148BEFA"
+				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "9CL4148BEFA_0_1"
+				(polyline
+					(pts
+						(xy 0 3.81) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.64)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "9CL4148BEFA_1_1"
+				(pin passive line
+					(at 0 -8.89 90)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -8.89 90)
+					(length 5.08)
+					(hide yes)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -8.89 90)
+					(length 5.08)
+					(hide yes)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 8.89 270)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7460,6 +7488,12 @@
 		(uuid "4f436c04-39a8-4f19-b510-2ef97e06caf0")
 	)
 	(junction
+		(at 45.72 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51ee2372-8b1d-43bb-b9d5-472f957f416e")
+	)
+	(junction
 		(at 259.08 342.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7586,12 +7620,6 @@
 		(uuid "8e30b6c9-f540-4ea4-a1f0-f0dc10344da3")
 	)
 	(junction
-		(at 52.07 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "916ca143-555c-48b4-9d23-495f30619b5c")
-	)
-	(junction
 		(at 276.86 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7608,6 +7636,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9aac53e1-45d6-4938-9cb8-742aadebf797")
+	)
+	(junction
+		(at 45.72 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b06fb4c-3a9e-4650-a1b8-9b4077e7c7d4")
 	)
 	(junction
 		(at 440.69 41.91)
@@ -7955,16 +7989,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 43.18) (xy 78.74 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04a13b37-e7a6-4e3f-ab7e-b8897b5bd7a7")
-	)
-	(wire
-		(pts
 			(xy 270.51 350.52) (xy 270.51 353.06)
 		)
 		(stroke
@@ -8155,16 +8179,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 43.18) (xy 64.77 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e400f2e-0dfe-4dc1-9fab-8bc45d1746e3")
-	)
-	(wire
-		(pts
 			(xy 325.12 290.83) (xy 325.12 289.56)
 		)
 		(stroke
@@ -8245,7 +8259,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 62.23) (xy 52.07 58.42)
+			(xy 45.72 66.04) (xy 45.72 62.23)
 		)
 		(stroke
 			(width 0)
@@ -8612,6 +8626,16 @@
 			(type default)
 		)
 		(uuid "265ed2ab-dc3d-416f-b384-b7d673747458")
+	)
+	(wire
+		(pts
+			(xy 45.72 43.18) (xy 78.74 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "266a8abc-3d50-4c7e-9eae-1e9be5bc7d70")
 	)
 	(wire
 		(pts
@@ -10125,6 +10149,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 62.23) (xy 45.72 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b5e1099-0f6a-4b5f-a478-9ef95364fd35")
+	)
+	(wire
+		(pts
 			(xy 276.86 93.98) (xy 276.86 92.71)
 		)
 		(stroke
@@ -10685,16 +10719,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 43.18) (xy 52.07 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96856817-5421-434f-aaa4-96edc5644f74")
-	)
-	(wire
-		(pts
 			(xy 66.04 96.52) (xy 66.04 99.06)
 		)
 		(stroke
@@ -10792,16 +10816,6 @@
 			(type default)
 		)
 		(uuid "9c45b544-bef8-47f8-8e07-d2c8606a8321")
-	)
-	(wire
-		(pts
-			(xy 44.45 58.42) (xy 52.07 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cd672c1-d098-4dcc-8cbb-a707f80423cf")
 	)
 	(wire
 		(pts
@@ -11335,16 +11349,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 48.26) (xy 52.07 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7121613-d4ab-4d53-85ee-9523b1394a5c")
-	)
-	(wire
-		(pts
 			(xy 45.72 154.94) (xy 45.72 161.29)
 		)
 		(stroke
@@ -11552,6 +11556,16 @@
 			(type default)
 		)
 		(uuid "c08e5982-9772-44a1-adc9-87f8fd09bb67")
+	)
+	(wire
+		(pts
+			(xy 45.72 43.18) (xy 45.72 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1f4d578-f6fc-413e-be6a-8a99cbbdd44e")
 	)
 	(wire
 		(pts
@@ -13144,12 +13158,12 @@
 		(uuid "816a4a59-0a49-4360-871e-4e75eed42a22")
 	)
 	(label "VSYS0"
-		(at 55.88 43.18 0)
+		(at 58.42 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "8a59e61a-f155-4438-8b44-ba7d7f6d7e76")
 	)
@@ -16504,7 +16518,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 64.77 43.18 0)
+		(at 45.72 43.18 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -16516,7 +16530,7 @@
 		(fields_autoplaced yes)
 		(uuid "1efa33b2-97db-459c-af2d-050c7ff7c7d5")
 		(property "Reference" "#FLG02"
-			(at 64.77 41.275 0)
+			(at 45.72 41.275 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16527,7 +16541,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 64.77 38.1 0)
+			(at 45.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16538,7 +16552,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 43.18 0)
+			(at 45.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16549,7 +16563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 43.18 0)
+			(at 45.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16560,7 +16574,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 64.77 43.18 0)
+			(at 45.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27899,8 +27913,8 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 52.07 58.42 0)
-		(mirror y)
+		(at 44.45 62.23 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27911,7 +27925,7 @@
 		(fields_autoplaced yes)
 		(uuid "96c80b35-35fd-4701-9d4e-b3812a5b46f3")
 		(property "Reference" "#FLG01"
-			(at 52.07 56.515 0)
+			(at 42.545 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27922,7 +27936,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 52.07 53.34 0)
+			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27933,7 +27947,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 58.42 0)
+			(at 44.45 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27944,7 +27958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 58.42 0)
+			(at 44.45 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27955,7 +27969,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 52.07 58.42 0)
+			(at 44.45 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27979,7 +27993,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 52.07 62.23 0)
+		(at 45.72 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27990,7 +28004,7 @@
 		(fields_autoplaced yes)
 		(uuid "970d152a-0087-49da-95fb-904db0425b89")
 		(property "Reference" "#PWR010"
-			(at 52.07 68.58 0)
+			(at 45.72 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28001,7 +28015,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 52.07 67.31 0)
+			(at 45.72 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28011,7 +28025,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 62.23 0)
+			(at 45.72 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28022,7 +28036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 62.23 0)
+			(at 45.72 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28033,7 +28047,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 62.23 0)
+			(at 45.72 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28613,9 +28627,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_Receptacle_2P")
-		(at 34.29 53.34 0)
-		(mirror x)
+		(lib_id "mainboard:9CL4148BEFA")
+		(at 45.72 53.34 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28625,7 +28639,7 @@
 		(dnp no)
 		(uuid "a40cbb12-7fed-4827-9b4f-7f63b7d95826")
 		(property "Reference" "J14"
-			(at 34.29 66.04 0)
+			(at 37.338 45.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28635,7 +28649,7 @@
 			)
 		)
 		(property "Value" "XT30UPB-M"
-			(at 34.29 63.5 0)
+			(at 37.338 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28644,8 +28658,8 @@
 				)
 			)
 		)
-		(property "Footprint" "mainboard:DC_Jack_HC-DC-084-2.1-03A_Vertical"
-			(at 29.718 53.086 0)
+		(property "Footprint" "mainboard:CONN-TH_9CL4148BEFA"
+			(at 45.72 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28655,8 +28669,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/HongCheng-HC_DC_084_2_103A/C55122157"
-			(at 34.29 53.34 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C48580349.pdf"
+			(at 45.72 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28667,7 +28681,7 @@
 			)
 		)
 		(property "Description" "2 Pins non-protected generic plug"
-			(at 34.544 53.34 0)
+			(at 45.72 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28677,8 +28691,30 @@
 				)
 			)
 		)
-		(property "LCSC" "C55122157"
-			(at 34.29 53.34 0)
+		(property "LCSC" "C48580349"
+			(at 45.72 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMZO"
+			(at 45.72 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "9CL4148BEFA"
+			(at 45.72 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28693,6 +28729,12 @@
 		)
 		(pin "2"
 			(uuid "df47f675-edd3-49ae-897c-0edd1b142609")
+		)
+		(pin "3"
+			(uuid "40043d35-87ac-4b97-a41c-d83010e010da")
+		)
+		(pin "4"
+			(uuid "5e4fcc28-fab5-45d6-9de1-acddf9587c01")
 		)
 		(instances
 			(project "muscle"
