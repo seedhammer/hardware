@@ -17618,7 +17618,6 @@
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 77.47 113.03 90)
-		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17628,7 +17627,7 @@
 		(dnp no)
 		(uuid "57e2e4a6-1c7f-4114-bf60-48a82c2fe133")
 		(property "Reference" "SW2"
-			(at 70.104 110.998 0)
+			(at 70.104 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17638,8 +17637,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TS3425BA"
-			(at 80.645 111.7601 90)
+		(property "Value" "GT-TC041B-H036-L1N"
+			(at 80.645 114.2999 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17650,7 +17649,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_Vertical_Wuerth_434133025816"
+		(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUL_EVQPUC"
 			(at 72.39 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -17661,7 +17660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/ShouHan-TS3425BA/C2681476"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/GSwitch-GT_TC041B_H036L1N/C2686893"
 			(at 72.39 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -17683,7 +17682,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2681476"
+		(property "LCSC" "C2686893"
 			(at 77.47 113.03 90)
 			(hide yes)
 			(show_name no)
