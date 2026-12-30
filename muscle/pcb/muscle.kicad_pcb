@@ -2838,6 +2838,12 @@
 		(path "/f475a195-4952-452e-b084-f0db94852679")
 		(sheetname "/")
 		(sheetfile "muscle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4663,6 +4669,12 @@
 		(path "/fddc9787-8689-4298-bca8-aea4a436dbc4")
 		(sheetname "/")
 		(sheetfile "muscle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6371,7 +6383,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22427220"
+		(property "LCSC" "C20539658"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12441,6 +12453,12 @@
 		(path "/d8d53d0f-cade-4898-b8b6-4d670595f0d6")
 		(sheetname "/")
 		(sheetfile "muscle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14322,6 +14340,12 @@
 		(path "/e880c7ab-a62f-4fca-9975-c05e9c3ee1cc")
 		(sheetname "/")
 		(sheetfile "muscle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25199,7 +25223,7 @@
 		(column_widths 6.347709 6.861496)
 		(row_heights 3.1 3.1 3.1)
 		(cells
-			(table_cell "EN"
+			(table_cell "S_EN"
 				(start 135.952291 45.37)
 				(end 142.3 48.47)
 				(margins 1.0025 1.0025 1.0025 1.0025)
@@ -25392,7 +25416,7 @@
 					(justify left mirror)
 				)
 			)
-			(table_cell ""
+			(table_cell "M_EN"
 				(start 161.152814 54.62)
 				(end 168.335691 57.8)
 				(margins 1.0025 1.0025 1.0025 1.0025)
