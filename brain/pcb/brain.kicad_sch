@@ -7694,10 +7694,6 @@
 		(uuid "795ff97f-88b0-4103-a542-e8986f491c4a")
 	)
 	(no_connect
-		(at 276.86 231.14)
-		(uuid "8b7738ae-ada2-492c-9205-ad42fc5d5d7e")
-	)
-	(no_connect
 		(at 158.75 107.95)
 		(uuid "a8ae0c79-9bb6-402e-bd95-7b94940cee29")
 	)
@@ -9390,6 +9386,16 @@
 			(type default)
 		)
 		(uuid "78f40f50-2ce4-44b2-a906-75d6f72dda07")
+	)
+	(wire
+		(pts
+			(xy 265.43 231.14) (xy 276.86 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79fd71b1-9742-468e-9343-1b536473d791")
 	)
 	(wire
 		(pts
@@ -11201,7 +11207,7 @@
 		)
 		(uuid "071784eb-19d9-4a78-a5c9-9545f7ce615c")
 	)
-	(label "~{IOPGOOD}"
+	(label "CONF"
 		(at 303.53 205.74 180)
 		(effects
 			(font
@@ -11241,7 +11247,7 @@
 		)
 		(uuid "11f652f7-15af-4fba-ae33-4fbc260348c0")
 	)
-	(label "DRV_RUN"
+	(label "DRV_EN"
 		(at 265.43 200.66 0)
 		(effects
 			(font
@@ -11381,6 +11387,16 @@
 		)
 		(uuid "2c167a5b-963c-4014-895d-c629c5089c26")
 	)
+	(label "DRV_EN"
+		(at 265.43 231.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2df14eef-ee4c-40f5-9c39-d15770a0b4ba")
+	)
 	(label "RESET"
 		(at 100.33 87.63 0)
 		(effects
@@ -11431,7 +11447,7 @@
 		)
 		(uuid "3a857448-79b6-495d-b00a-410a0cc64ba4")
 	)
-	(label "~{IOPGOOD}"
+	(label "CONF"
 		(at 173.99 146.05 180)
 		(effects
 			(font
@@ -11761,7 +11777,7 @@
 		)
 		(uuid "94700195-264e-4878-a16f-fca39b7d11e6")
 	)
-	(label "DRV_RUN"
+	(label "DRV_EN"
 		(at 173.99 130.81 180)
 		(effects
 			(font
